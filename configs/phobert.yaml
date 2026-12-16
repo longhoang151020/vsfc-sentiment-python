@@ -1,0 +1,12 @@
+# Cấu hình đã dùng để tinh chỉnh mô hình PhoBERT cuối cùng (khớp models/phobert/train_config.json)
+base_model: vinai/phobert-base
+max_len: 48
+batch_size: 32
+lr: 3.0e-5
+weight_decay: 0.01
+epochs: 2
+warmup_ratio: 0.1
+patience: 2
+seed: 42
+num_classes: 2
+labels: [tiêu cực, tích cực]

@@ -1,0 +1,17 @@
+﻿,Công việc,Kết quả
+1,Khảo sát dữ liệu,"Train 11,426 mẫu, Validation 1,583 mẫu, Test 3,166 mẫu, 3 thuộc tính"
+2,Phân phối và chất lượng nhãn,"Train: tiêu cực 46.6%, trung tính 4.01%, tích cực 49.39%; imbalance ratio 12.32; nhãn lỗi/thiếu: 0"
+3,Kiểm tra tính toàn vẹn,"Train: NaN 0, câu rỗng 0, khác NFC 0, khoảng trắng thừa 5, có chữ in hoa 0, html_tag 0, html_entity 0, url 0, email 0, ký tự lỗi (�) 0, ký tự điều khiển 0"
+4,Phân tích nhiễu ngôn ngữ,"Train: dấu thanh kiểu mới 31 câu, kiểu cũ 215 câu; 15 câu chỉ ASCII; 605 câu code-mixing (5.29%); emoji 0; 377 câu có token thay thế"
+5,Phân tích trùng lặp,"Trùng toàn bộ dòng 0; trùng câu 1; trùng sau chuẩn hóa 85; 2 nhóm xung đột nhãn (4 dòng); 2129 cặp cosine>=0.9 (77 cặp khác nhãn); val trùng train 27, test trùng train 46"
+6,Phân tích độ dài văn bản,"BiLSTM (underthesea): trung bình 11.15 token, tối đa 122"
+7,Phân tích tần suất từ và N-grams,"Top unigram/bigram/trigram theo từng nhãn: tiêu cực: cho sinh_viên, khó hiểu, để sinh_viên; trung tính: không có, có ý_kiến, em không; tích cực: dễ hiểu, thầy dạy, rất nhiệt_tình"
+8,Phân tích code-mixing theo nhãn,"tiêu cực: 8.28%; trung tính: 4.59%; tích cực: 2.53%. Từ phổ biến: slide, code, deadline, seminar, up, fraction"
+9,Phân tích từ khóa đặc trưng,"Top Chi-square: nhiệt_tình, không, nên, dễ, rất, cần; Chi-square và MI chung 18/20 từ, Jaccard = 0.8182; log-odds tích cực: nhiệt_tình, rất, dễ, dạy; tiêu cực: không, nên, cần, khó"
+10,Phân tích độ phủ từ vựng,"127,413 token; 4,009 từ vựng; 1,932 từ xuất hiện một lần (48.19%); từ hiếm (≤5 lần) 72.59%; TTR 0.0315; Zipf slope -1.31; Heaps β 0.491"
+11,Khảo sát Min Frequency,"min_freq = 2: vocab 2,079 (gồm <pad>, <unk>), độ phủ token train 98.48%"
+12,Phân tích OOV Rate,"min_freq = 2: 344/16,760 token validation là OOV (2.0525%); độ phủ 97.9475%"
+13,Phân tích Subword PhoBERT,Chưa chạy (không tải được PhoBERT tokenizer)
+14,Phân tích UNK Rate,Chưa chạy (không tải được PhoBERT tokenizer)
+15,Lựa chọn Max Length,Max Length = 64 cho cả hai mô hình. Độ phủ: len_word/train 99.85%; len_word/validation 99.81%
+16,Tổng kết EDA,"Bỏ nhãn trung tính (4%, phân loại 2 lớp); chuẩn hóa NFC, kiểu dấu thanh, khoảng trắng, token wzjwz; xử lý câu trùng và xung đột nhãn; loại câu train trùng validation/test; tách từ underthesea; vocab BiLSTM min_freq = 2; max_len = 64"

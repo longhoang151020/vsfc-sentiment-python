@@ -1,0 +1,10 @@
+[project]
+name = "vsfc-sentiment"
+version = "1.0.0"
+description = "Phân loại cảm xúc phản hồi sinh viên UIT-VSFC bằng BiLSTM và PhoBERT"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = ["slow: kiểm tra trên toàn bộ dữ liệu, cần mô hình đã huấn luyện (bỏ qua bằng -m 'not slow')"]

@@ -1,0 +1,14 @@
+torch
+transformers
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+underthesea
+wordfreq
+streamlit
+jupyter
+gdown
+pyyaml
+pytest

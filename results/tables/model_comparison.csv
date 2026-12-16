@@ -1,0 +1,2 @@
+﻿Mô hình,Val acc,Val macro-F1,Test acc,Test macro-F1,F1 tiêu cực,F1 tích cực,Số epoch
+BiLSTM,0.9556,0.9555,0.945,0.9449,0.9425,0.9472,9

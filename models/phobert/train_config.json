@@ -1,0 +1,16 @@
+{
+  "max_len": 48,
+  "batch_size": 32,
+  "lr": 3e-05,
+  "weight_decay": 0.01,
+  "epochs": 2,
+  "warmup_ratio": 0.1,
+  "patience": 2,
+  "seed": 42,
+  "num_classes": 2,
+  "base_model": "vinai/phobert-base",
+  "labels": [
+    "tiêu cực",
+    "tích cực"
+  ]
+}

@@ -1,0 +1,15 @@
+# Siêu tham số BiLSTM (đọc bằng src.config.BiLSTMConfig.from_yaml)
+max_len: 64
+emb_dim: 200
+hidden: 128
+layers: 2
+dropout: 0.4
+batch_size: 64
+lr: 0.001
+weight_decay: 1.0e-5
+epochs: 15
+patience: 3
+seed: 42
+num_classes: 2
+min_freq: 2
+labels: [tiêu cực, tích cực]
